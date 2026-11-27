@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>㈜탐라건축도장 | 제주 서귀포 건축도장·방수·시설물 유지보수</title>
+<meta name="description" content="제주 서귀포 ㈜탐라건축도장(TAMRA PAINTING). 건축도장, 옥상 방수·차열페인트, 시설물 유지보수 전문건설업체.">
+<link rel="icon" href="images/icon.png">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  :root{
+    --navy:#1b2070; --navy-d:#11154d; --ink:#1d2433; --gray:#5d6577; --line:#e6e8ef;
+    --bg:#f6f7fb; --gold:#c9a95c; --gold-l:#efe3c2;
+    --r:18px; --shadow:0 18px 40px -18px rgba(17,21,77,.35);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Pretendard,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;color:var(--ink);line-height:1.7;background:#fff;-webkit-font-smoothing:antialiased;word-break:keep-all}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+  /* header */
+  header{position:fixed;inset:0 0 auto 0;z-index:50;transition:.3s}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:78px}
+  header .logo img{height:60px;width:auto}
+  header .logo .w{display:block} header .logo .c{display:none}
+  header.solid{background:rgba(255,255,255,.96);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
+  header.solid .logo .w{display:none} header.solid .logo .c{display:block}
+  nav{display:flex;align-items:center;gap:30px}
+  nav a{font-size:15px;font-weight:600;color:#fff;opacity:.9;transition:.2s}
+  header.solid nav a{color:var(--ink)}
+  nav a:hover{opacity:1;color:var(--gold)}
+  nav .call{background:var(--gold);color:var(--navy-d)!important;padding:10px 20px;border-radius:999px;font-weight:700;opacity:1}
+  nav .call:hover{filter:brightness(1.05);color:var(--navy-d)!important}
+
+  /* hero */
+  .hero{position:relative;min-height:min(100vh,860px);display:flex;align-items:center;color:#fff;overflow:hidden}
+  .hero .bg{position:absolute;inset:0;background:url(images/nw_hero.jpg) center/cover;transform:scale(1.06);animation:zoom 14s ease-out forwards}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(17,21,77,.94) 0%,rgba(27,32,112,.78) 45%,rgba(27,32,112,.25) 100%)}
+  @keyframes zoom{to{transform:scale(1)}}
+  .hero .wrap{position:relative;z-index:2;padding-top:90px;padding-bottom:60px}
+  .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:3px;color:var(--gold)}
+  .eyebrow::before{content:"";width:28px;height:2px;background:var(--gold)}
+  .hero h1{font-size:clamp(40px,7vw,76px);line-height:1.15;font-weight:800;letter-spacing:-2px;margin:18px 0 22px}
+  .hero h1 em{font-style:normal;color:var(--gold)}
+  .hero p{font-size:clamp(16px,2vw,20px);opacity:.88;max-width:560px}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:16px 28px;border-radius:999px;font-weight:700;font-size:16px;transition:.2s}
+  .btn.gold{background:var(--gold);color:var(--navy-d)}
+  .btn.gold:hover{transform:translateY(-2px);box-shadow:0 10px 24px -8px rgba(201,169,92,.7)}
+  .btn.line{border:1.5px solid rgba(255,255,255,.6);color:#fff}
+  .btn.line:hover{background:rgba(255,255,255,.1)}
+  .badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:54px}
+  .badges span{font-size:13.5px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(4px)}
+  .scroll{position:absolute;left:50%;bottom:26px;z-index:2;transform:translateX(-50%);color:#fff;opacity:.6;font-size:12px;letter-spacing:2px;text-align:center}
+  .scroll::after{content:"";display:block;width:1px;height:34px;background:#fff;margin:8px auto 0;animation:drop 1.8s infinite}
+  @keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+  /* sections */
+  section{padding:120px 0}
+  .head{max-width:680px;margin-bottom:56px}
+  .head.center{text-align:center;margin-left:auto;margin-right:auto}
+  .head.center .eyebrow::after{content:"";width:28px;height:2px;background:var(--gold)}
+  h2{font-size:clamp(30px,4.4vw,46px);line-height:1.25;letter-spacing:-1.2px;color:var(--navy-d);margin:14px 0 16px;font-weight:800}
+  .head p{color:var(--gray);font-size:17px}
+
+  /* services */
+  .svc{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .svc .card{position:relative;padding:36px 28px 32px;border-radius:var(--r);background:#fff;border:1px solid var(--line);transition:.3s;overflow:hidden}
+  .svc .card::before{content:"";position:absolute;left:0;top:0;height:4px;width:0;background:var(--gold);transition:.4s}
+  .svc .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:transparent}
+  .svc .card:hover::before{width:100%}
+  .svc .num{font-size:13px;font-weight:700;color:var(--gold);letter-spacing:1px}
+  .svc svg{width:44px;height:44px;margin:18px 0 18px;color:var(--navy)}
+  .svc h3{font-size:21px;color:var(--navy-d);margin-bottom:10px;letter-spacing:-.4px}
+  .svc p{font-size:15px;color:var(--gray)}
+  .svc ul{list-style:none;margin-top:16px;display:flex;flex-wrap:wrap;gap:6px}
+  .svc li{font-size:12.5px;padding:4px 10px;border-radius:999px;background:var(--bg);color:var(--navy)}
+
+  /* projects */
+  .projects{background:var(--bg)}
+  .proj{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center;margin-bottom:100px}
+  .proj:last-child{margin-bottom:0}
+  .proj.rev .ba{order:2}
+  .ba{position:relative;aspect-ratio:16/10;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);user-select:none;background:#ddd}
+  .ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+  .ba .before{clip-path:inset(0 50% 0 0)}
+  .ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:4;margin:0}
+  .ba .bar{position:absolute;top:0;bottom:0;left:50%;width:2px;background:#fff;z-index:3;transform:translateX(-50%);pointer-events:none}
+  .ba .knob{position:absolute;top:50%;left:50%;width:54px;height:54px;border-radius:50%;background:#fff;transform:translate(-50%,-50%);display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.25);color:var(--navy);font-weight:800;font-size:15px;letter-spacing:-2px}
+  .ba .lb{position:absolute;bottom:16px;z-index:2;font-size:13px;font-weight:700;padding:6px 14px;border-radius:999px;pointer-events:none}
+  .ba .lb.l{left:16px;background:rgba(0,0,0,.6);color:#fff}
+  .ba .lb.r{right:16px;background:var(--gold);color:var(--navy-d)}
+  .ba .hint{position:absolute;top:16px;left:50%;transform:translateX(-50%);z-index:2;font-size:12.5px;color:#fff;background:rgba(17,21,77,.65);padding:5px 12px;border-radius:999px;pointer-events:none;white-space:nowrap}
+  .info .meta{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+  .info .meta span{font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--navy)}
+  .info h3{font-size:clamp(24px,3vw,32px);line-height:1.3;color:var(--navy-d);letter-spacing:-.8px;margin-bottom:14px}
+  .info > p{color:var(--gray);font-size:16px;margin-bottom:24px}
+  .info dl{display:grid;grid-template-columns:88px 1fr;gap:12px 16px;padding-top:22px;border-top:1px solid #dfe2ea;font-size:15px}
+  .info dt{color:#9097a8;font-weight:600}
+  .info dd{color:var(--ink)}
+
+  /* career */
+  .career-top{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;align-items:center}
+  .note{display:inline-block;font-size:13.5px;color:var(--navy);background:var(--gold-l);padding:6px 14px;border-radius:999px;margin-bottom:22px;font-weight:600}
+  .tl{list-style:none;border-left:2px solid var(--line);margin-left:6px}
+  .tl li{position:relative;padding:0 0 26px 26px}
+  .tl li:last-child{padding-bottom:0}
+  .tl li::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--gold)}
+  .tl .dt{font-size:13px;font-weight:700;color:var(--gold);letter-spacing:.5px}
+  .tl b{display:block;font-size:18px;color:var(--navy-d);margin:2px 0 4px;letter-spacing:-.3px}
+  .tl span{font-size:14.5px;color:var(--gray)}
+  .feature{position:relative;display:block;aspect-ratio:16/10;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);cursor:zoom-in}
+  .feature img{width:100%;height:100%;object-fit:cover;transition:.6s}
+  .feature:hover img{transform:scale(1.04)}
+  .feature span{position:absolute;left:0;right:0;bottom:0;padding:40px 22px 18px;color:#fff;font-weight:700;background:linear-gradient(transparent,rgba(17,21,77,.8))}
+  .strip{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:40px}
+  .strip a{aspect-ratio:4/3;border-radius:12px;overflow:hidden;cursor:zoom-in}
+  .strip img{width:100%;height:100%;object-fit:cover;transition:.5s}
+  .strip a:hover img{transform:scale(1.07)}
+
+  /* process */
+  .steps{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;counter-reset:s}
+  .step{counter-increment:s}
+  .step figure{position:relative;aspect-ratio:1/1;border-radius:14px;overflow:hidden;margin-bottom:16px}
+  .step img{width:100%;height:100%;object-fit:cover;transition:.5s}
+  .step:hover img{transform:scale(1.07)}
+  .step figure::after{content:"0" counter(s);position:absolute;left:12px;top:10px;font-weight:800;font-size:22px;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.5)}
+  .step b{display:block;font-size:16.5px;color:var(--navy-d);margin-bottom:4px}
+  .step span{font-size:14px;color:var(--gray)}
+  .steps-note{margin-top:28px;color:#9097a8;font-size:14px;text-align:center}
+
+  /* why */
+  .why{background:var(--navy-d);color:#fff;position:relative;overflow:hidden}
+  .why::before{content:"";position:absolute;right:-120px;top:-60px;width:520px;height:620px;background:url(images/icon_white.png) center/contain no-repeat;opacity:.05}
+  .why h2{color:#fff}
+  .why .head p{color:rgba(255,255,255,.7)}
+  .why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.12);border-radius:var(--r);overflow:hidden}
+  .why-grid div{background:var(--navy-d);padding:38px 30px}
+  .why-grid .n{font-size:44px;font-weight:800;color:var(--gold);line-height:1;margin-bottom:22px;font-family:Georgia,serif}
+  .why-grid b{display:block;font-size:19px;margin-bottom:10px}
+  .why-grid span{font-size:15px;color:rgba(255,255,255,.7)}
+
+  /* gallery */
+  .gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:14px}
+  .gal a{position:relative;border-radius:14px;overflow:hidden;cursor:zoom-in}
+  .gal a.big{grid-column:span 2;grid-row:span 2}
+  .gal a.wide{grid-column:span 2}
+  .gal img{width:100%;height:100%;object-fit:cover;transition:.5s}
+  .gal a:hover img{transform:scale(1.06)}
+  .gal a span{position:absolute;left:0;right:0;bottom:0;padding:34px 16px 14px;color:#fff;font-size:14px;font-weight:600;background:linear-gradient(transparent,rgba(17,21,77,.8));opacity:0;transition:.3s}
+  .gal a:hover span{opacity:1}
+  .lightbox{position:fixed;inset:0;z-index:100;background:rgba(8,10,35,.92);display:none;align-items:center;justify-content:center;padding:30px;cursor:zoom-out}
+  .lightbox.on{display:flex}
+  .lightbox img{max-height:88vh;border-radius:10px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+  .lightbox p{position:absolute;bottom:24px;left:0;right:0;text-align:center;color:#fff;font-size:15px}
+
+  /* contact */
+  .contact{padding:0 0 120px}
+  .cbox{display:grid;grid-template-columns:1.1fr 1fr;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+  .cl{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-d) 100%);color:#fff;padding:60px 56px}
+  .cl h2{color:#fff;margin-top:12px}
+  .cl p{color:rgba(255,255,255,.75)}
+  .phone{display:block;font-size:clamp(34px,5vw,50px);font-weight:800;letter-spacing:-1px;color:var(--gold);margin:28px 0 6px}
+  .cl .sub{font-size:14.5px}
+  .cl .cta{margin-top:30px}
+  .cr{background:#fff;padding:60px 56px}
+  .cr img{height:84px;width:auto;margin-bottom:30px}
+  .cr dl{display:grid;grid-template-columns:96px 1fr;gap:14px 16px;font-size:15.5px}
+  .cr dt{color:#9097a8;font-weight:600}
+  .cr dd a{color:var(--navy);font-weight:600}
+
+  footer{background:#0b0e33;color:#8d93b5;font-size:13.5px;padding:40px 0}
+  footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+  footer img{height:38px;opacity:.85}
+
+  .mcall{display:none}
+
+  /* reveal */
+  .rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+  .rv.in{opacity:1;transform:none}
+
+  @media (max-width:1024px){
+    .svc{grid-template-columns:repeat(2,1fr)}
+    .steps{grid-template-columns:repeat(3,1fr)}
+    .why-grid{grid-template-columns:repeat(2,1fr)}
+    .proj,.cbox,.career-top{grid-template-columns:1fr}
+    .strip{grid-template-columns:repeat(3,1fr)}
+    .proj{gap:30px}
+    .proj.rev .ba{order:0}
+    .gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:180px}
+  }
+  @media (max-width:640px){
+    nav a:not(.call){display:none}
+    header .logo img{height:38px}
+    section{padding:80px 0}
+    .svc,.why-grid{grid-template-columns:1fr}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .gal a.big{grid-column:span 2;grid-row:span 1}
+    .cl,.cr{padding:40px 28px}
+    .badges{margin-top:36px}
+    .mcall{display:flex;position:fixed;left:16px;right:16px;bottom:16px;z-index:60;justify-content:center;align-items:center;gap:8px;padding:16px;border-radius:999px;background:var(--gold);color:var(--navy-d);font-weight:800;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+    footer{padding-bottom:100px}
+  }
+</style>
+</head>
+<body>
+
+<header id="hd">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="㈜탐라건축도장 처음으로">
+      <img class="w" src="images/logo_white.png" alt="㈜탐라건축도장 TAMRA PAINTING">
+      <img class="c" src="images/logo.png" alt="㈜탐라건축도장 TAMRA PAINTING">
+    </a>
+    <nav>
+      <a href="#service">사업 분야</a>
+      <a href="#works">시공 실적</a>
+      <a href="#career">대표 경력</a>
+      <a href="#process">시공 과정</a>
+      <a href="#contact">회사 정보</a>
+      <a class="call" href="tel:064-805-7799">064-805-7799</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="bg"></div>
+  <div class="wrap">
+    <div class="eyebrow">TAMRA PAINTING · SEOGWIPO JEJU</div>
+    <h1>정직한 시공,<br><em>완벽한 마감</em></h1>
+    <p>제주 서귀포의 건축도장 · 방수 · 시설물 유지보수 전문건설업체.<br>공공시설부터 건물 옥상까지, 끝까지 책임지고 칠합니다.</p>
+    <div class="cta">
+      <a class="btn gold" href="tel:064-805-7799">📞 견적 문의하기</a>
+      <a class="btn line" href="#works">시공 실적 보기 →</a>
+    </div>
+    <div class="badges">
+      <span>전문건설업 · 도장·습식·방수</span>
+      <span>관공서 공사 수행</span>
+      <span>여성기업</span>
+      <span>서귀포 현지 업체</span>
+    </div>
+  </div>
+  <div class="scroll">SCROLL</div>
+</section>
+
+<section id="service">
+  <div class="wrap">
+    <div class="head rv">
+      <div class="eyebrow">OUR SERVICE</div>
+      <h2>건물의 수명을 늘리는<br>네 가지 공사</h2>
+      <p>바탕면 정리부터 마감까지 정해진 공정을 지켜 시공합니다.</p>
+    </div>
+    <div class="svc">
+      <div class="card rv">
+        <div class="num">01</div>
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="6" width="28" height="12" rx="3"/><path d="M36 12h4v10H24v6"/><rect x="20" y="28" width="8" height="15" rx="2"/></svg>
+        <h3>건축도장</h3>
+        <p>건물 외벽, 철재, 실내 도장. 녹 제거와 방청 하도부터 상도 마감까지.</p>
+        <ul><li>외벽 도장</li><li>철재 방청</li><li>실내 도장</li></ul>
+      </div>
+      <div class="card rv">
+        <div class="num">02</div>
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 6c6 8 12 14 12 21a12 12 0 0 1-24 0c0-7 6-13 12-21z"/><path d="M18 29a6 6 0 0 0 6 6"/></svg>
+        <h3>방수 · 차열도장</h3>
+        <p>옥상과 지붕의 누수를 막고, 차열페인트로 여름철 실내 온도를 낮춥니다.</p>
+        <ul><li>옥상 방수</li><li>차열페인트</li><li>우레탄</li></ul>
+      </div>
+      <div class="card rv">
+        <div class="num">03</div>
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 40h36"/><path d="M10 40V18l14-10 14 10v22"/><path d="M18 26h12M18 32h12"/></svg>
+        <h3>습식 공사</h3>
+        <p>미장, 스타코, 타일 등 물을 쓰는 마감 공사로 벽면을 새로 정리합니다.</p>
+        <ul><li>미장</li><li>스타코</li><li>타일</li></ul>
+      </div>
+      <div class="card rv">
+        <div class="num">04</div>
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M30 8a9 9 0 0 0-11 11L7 31a4 4 0 0 0 6 6l12-12a9 9 0 0 0 11-11l-5 5-5-1-1-5z"/></svg>
+        <h3>시설물 유지보수</h3>
+        <p>공원 운동기구, 공공시설물의 도장·부품 교체·소음 수리까지 한 번에.</p>
+        <ul><li>운동기구 보수</li><li>부품 교체</li><li>고압세척</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="projects" id="works">
+  <div class="wrap">
+    <div class="head center rv">
+      <div class="eyebrow">PROJECTS</div>
+      <h2>사진으로 보는 시공 실적</h2>
+      <p>가운데 동그라미를 좌우로 밀어서 시공 전과 후를 비교해 보세요.</p>
+    </div>
+
+    <div class="proj rv">
+      <div class="ba">
+        <img src="images/nw_after.jpg" alt="남원청소년문화의집 옥상 차열페인트 시공 후">
+        <img class="before" src="images/nw_before.jpg" alt="남원청소년문화의집 옥상 시공 전">
+        <div class="bar"><div class="knob">◀▶</div></div>
+        <span class="lb l">시공 전</span><span class="lb r">시공 후</span>
+        <span class="hint">← 밀어서 비교 →</span>
+        <input type="range" min="0" max="100" value="50" aria-label="시공 전후 비교">
+      </div>
+      <div class="info">
+        <div class="meta"><span>2026. 09</span><span>방수 · 차열도장</span><span>관공서</span></div>
+        <h3>서귀포시 남원청소년문화의집<br>옥상 차열페인트 도장공사</h3>
+        <p>오래된 초록색 옥상 바닥을 청소하고 바탕면을 정리한 뒤, 프라이머와 차열페인트 2회 도장으로 햇빛을 반사하는 밝은 옥상으로 바꿨습니다.</p>
+        <dl>
+          <dt>발주처</dt><dd>서귀포시</dd>
+          <dt>공종</dt><dd>옥상 바닥·벽체 차열페인트 도장</dd>
+          <dt>공정</dt><dd>청소 → 바탕면 정리 → 프라이머 → 차열페인트 1·2차</dd>
+        </dl>
+      </div>
+    </div>
+
+    <div class="proj rev rv">
+      <div class="ba">
+        <img src="images/after1.jpg" alt="영천동 야외운동기구 도장 후">
+        <img class="before" src="images/before1.jpg" alt="영천동 야외운동기구 도장 전">
+        <div class="bar"><div class="knob">◀▶</div></div>
+        <span class="lb l">시공 전</span><span class="lb r">시공 후</span>
+        <span class="hint">← 밀어서 비교 →</span>
+        <input type="range" min="0" max="100" value="50" aria-label="시공 전후 비교">
+      </div>
+      <div class="info">
+        <div class="meta"><span>2026. 11</span><span>시설물 유지보수</span><span>관공서</span></div>
+        <h3>서귀포시 영천동<br>야외운동기구 보수공사</h3>
+        <p>마을 곳곳 5개소의 녹슨 야외운동기구를 녹 제거·방청 후 다시 칠하고, 낡은 안장과 손잡이를 새것으로 교체했습니다.</p>
+        <dl>
+          <dt>발주처</dt><dd>서귀포시 영천동</dd>
+          <dt>공종</dt><dd>운동기구 도장, 안장·손잡이 교체, 소음 수리</dd>
+          <dt>공정</dt><dd>녹 제거 → 방청 하도 → 상도 2회 → 부품 교체</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="career">
+  <div class="wrap">
+    <div class="head rv">
+      <div class="eyebrow">CAREER</div>
+      <h2>대표 시공 경력</h2>
+      <p>법인을 세우기 전부터 대표와 시공팀이 직접 칠해 온 관공서 현장입니다.</p>
+    </div>
+    <div class="career-top">
+      <div class="rv">
+        <div class="note">법인 설립(2026. 9) 전 참여 현장</div>
+        <ul class="tl">
+          <li><div class="dt">2026. 04 – 07</div><b>서귀포 월드컵경기장 도장공사</b><span>긴급안전점검 후속 공사. 경기장 외벽, 출입구, 계단, 난간 도장</span></li>
+          <li><div class="dt">2026. 02 – 03</div><b>대륜동주민센터 청사 외벽 도장공사</b><span>주민센터 청사 외벽 전체 도장</span></li>
+          <li><div class="dt">2026</div><b>대륜동주민센터 옥상 방수공사</b><span>주민센터 옥상 방수</span></li>
+        </ul>
+      </div>
+      <a class="feature rv" href="images/wc_1.jpg" data-cap="서귀포 월드컵경기장 출입구 도장">
+        <img src="images/wc_1.jpg" alt="서귀포 월드컵경기장 출입구 도장">
+        <span>서귀포 월드컵경기장 · 출입구 외벽 도장</span>
+      </a>
+    </div>
+    <div class="strip rv">
+      <a href="images/wc_after.jpg" data-cap="관중석 계단 도장 완료"><img src="images/wc_after.jpg" alt="계단 도장 완료" loading="lazy"></a>
+      <a href="images/wc_2.jpg" data-cap="크레인을 이용한 고소 도장 작업"><img src="images/wc_2.jpg" alt="크레인 고소 작업" loading="lazy"></a>
+      <a href="images/wc_3.jpg" data-cap="고소작업대를 이용한 천장 도장"><img src="images/wc_3.jpg" alt="고소작업대 작업" loading="lazy"></a>
+      <a href="images/wc_4.jpg" data-cap="경기장 외벽 도장"><img src="images/wc_4.jpg" alt="경기장 외벽 도장" loading="lazy"></a>
+      <a href="images/wc_5.jpg" data-cap="관중석 계단 도장 작업"><img src="images/wc_5.jpg" alt="계단 도장 작업" loading="lazy"></a>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <div class="head rv">
+      <div class="eyebrow">PROCESS</div>
+      <h2>옥상 차열도장,<br>이렇게 시공합니다</h2>
+      <p>남원청소년문화의집 현장의 실제 시공 사진입니다. 한 단계도 건너뛰지 않습니다.</p>
+    </div>
+    <div class="steps">
+      <div class="step rv"><figure><img src="images/nw_s1.jpg" alt="작업 전 청소" loading="lazy"></figure><b>작업 전 청소</b><span>먼지와 이물질을 깨끗이 제거</span></div>
+      <div class="step rv"><figure><img src="images/nw_s2.jpg" alt="바탕면 정리" loading="lazy"></figure><b>바탕면 정리</b><span>들뜬 곳과 균열 부위 보수</span></div>
+      <div class="step rv"><figure><img src="images/nw_s3.jpg" alt="프라이머" loading="lazy"></figure><b>프라이머</b><span>페인트가 잘 붙도록 하도 작업</span></div>
+      <div class="step rv"><figure><img src="images/nw_s4.jpg" alt="차열페인트 1차" loading="lazy"></figure><b>차열페인트 1차</b><span>벽체와 바닥 1차 도장</span></div>
+      <div class="step rv"><figure><img src="images/nw_s5.jpg" alt="차열페인트 2차" loading="lazy"></figure><b>차열페인트 2차</b><span>얼룩 없이 균일하게 2차 도장</span></div>
+      <div class="step rv"><figure><img src="images/nw_s6.jpg" alt="공사 완료" loading="lazy"></figure><b>공사 완료</b><span>사진대지와 함께 준공</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap">
+    <div class="head rv">
+      <div class="eyebrow">WHY TAMRA</div>
+      <h2>탐라건축도장이<br>일하는 방식</h2>
+      <p>발주처가 다시 찾는 업체가 되기 위해 지키는 네 가지 약속입니다.</p>
+    </div>
+    <div class="why-grid rv">
+      <div><div class="n">01</div><b>모든 공정을 사진으로</b><span>시공 전·중·후 사진을 남겨 사진대지로 드립니다.</span></div>
+      <div><div class="n">02</div><b>서류까지 깔끔하게</b><span>견적서부터 착공·준공 서류, 대금 청구까지 빠짐없이 챙깁니다.</span></div>
+      <div><div class="n">03</div><b>하자는 끝까지</b><span>하자담보 기간 안에 문제가 생기면 다시 가서 고칩니다.</span></div>
+      <div><div class="n">04</div><b>가까운 서귀포 업체</b><span>현장 가까이 있어서 빨리 보고 빨리 고칩니다.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <div class="head center rv">
+      <div class="eyebrow">GALLERY</div>
+      <h2>현장 갤러리</h2>
+      <p>사진을 누르면 크게 볼 수 있습니다.</p>
+    </div>
+    <div class="gal rv">
+      <a class="big" href="images/nw_after2.jpg" data-cap="남원청소년문화의집 옥상 차열도장 완료"><img src="images/nw_after2.jpg" alt="" loading="lazy"><span>남원 · 옥상 차열도장 완료</span></a>
+      <a href="images/nw_g2.jpg" data-cap="차열페인트 도장 작업"><img src="images/nw_g2.jpg" alt="" loading="lazy"><span>남원 · 차열페인트 도장</span></a>
+      <a href="images/work1.jpg" data-cap="영천동 운동기구 도장 작업"><img src="images/work1.jpg" alt="" loading="lazy"><span>영천동 · 운동기구 도장</span></a>
+      <a href="images/nw_g1.jpg" data-cap="옥상 벽체 프라이머 작업"><img src="images/nw_g1.jpg" alt="" loading="lazy"><span>남원 · 벽체 프라이머</span></a>
+      <a href="images/case1.jpg" data-cap="영천동 운동기구 도장 완료"><img src="images/case1.jpg" alt="" loading="lazy"><span>영천동 · 도장 완료</span></a>
+      <a class="wide" href="images/nw_hero.jpg" data-cap="남원청소년문화의집 옥상 완료"><img src="images/nw_hero.jpg" alt="" loading="lazy"><span>남원 · 옥상 전경</span></a>
+      <a href="images/case2.jpg" data-cap="영천동 손잡이 교체"><img src="images/case2.jpg" alt="" loading="lazy"><span>영천동 · 손잡이 교체</span></a>
+      <a href="images/after2.jpg" data-cap="영천동 운동기구 재도장"><img src="images/after2.jpg" alt="" loading="lazy"><span>영천동 · 재도장</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="cbox rv">
+      <div class="cl">
+        <div class="eyebrow">CONTACT</div>
+        <h2>현장 사진만 보내 주세요.<br>견적은 빠르게 드립니다.</h2>
+        <p>관공서 소액공사, 건물 도장·방수, 시설물 보수 모두 상담해 드립니다.</p>
+        <a class="phone" href="tel:064-805-7799">064-805-7799</a>
+        <div class="sub">팩스 064-805-9344 · 이메일 tamra0703@naver.com</div>
+        <div class="cta">
+          <a class="btn gold" href="tel:064-805-7799">📞 전화하기</a>
+          <a class="btn line" href="mailto:tamra0703@naver.com">✉ 사진 보내기</a>
+        </div>
+      </div>
+      <div class="cr">
+        <img src="images/logo.png" alt="㈜탐라건축도장 TAMRA PAINTING">
+        <dl>
+          <dt>상호</dt><dd>㈜탐라건축도장</dd>
+          <dt>대표이사</dt><dd>김정아</dd>
+          <dt>사업자번호</dt><dd>818-88-03819</dd>
+          <dt>업종</dt><dd>전문건설업 (도장·습식·방수)</dd>
+          <dt>주소</dt><dd>제주 서귀포시 김정문화로41번길 4, 2층<br><a href="https://map.naver.com/p/search/%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C%20%EA%B9%80%EC%A0%95%EB%AC%B8%ED%99%94%EB%A1%9C41%EB%B2%88%EA%B8%B8%204" target="_blank" rel="noopener">네이버 지도에서 보기 →</a></dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img src="images/logo_white.png" alt="㈜탐라건축도장">
+    <div>㈜탐라건축도장 · 대표이사 김정아 · 사업자번호 818-88-03819<br>제주 서귀포시 김정문화로41번길 4, 2층 · 064-805-7799 · © 2026 TAMRA PAINTING</div>
+  </div>
+</footer>
+
+<a class="mcall" href="tel:064-805-7799">📞 064-805-7799 전화 문의</a>
+
+<div class="lightbox" id="lb"><img alt=""><p></p></div>
+
+<script>
+  // 헤더: 스크롤하면 흰 배경
+  const hd = document.getElementById('hd');
+  const onScroll = () => hd.classList.toggle('solid', scrollY > 60);
+  addEventListener('scroll', onScroll); onScroll();
+
+  // 시공 전후 비교
+  document.querySelectorAll('.ba').forEach(ba => {
+    const r = ba.querySelector('input'), b = ba.querySelector('.before'), bar = ba.querySelector('.bar'), hint = ba.querySelector('.hint');
+    r.addEventListener('input', () => {
+      b.style.clipPath = `inset(0 ${100 - r.value}% 0 0)`; bar.style.left = r.value + '%';
+      if (hint) hint.style.display = 'none';
+    });
+  });
+
+  // 스크롤하면 나타나기
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
+  document.querySelectorAll('.rv').forEach((el, i) => { el.style.transitionDelay = (el.classList.contains('step') || el.classList.contains('card') ? (i % 6) * 80 : 0) + 'ms'; io.observe(el); });
+
+  // 갤러리 크게 보기
+  const lb = document.getElementById('lb');
+  document.querySelectorAll('.gal a, .strip a, a.feature').forEach(a => a.addEventListener('click', e => {
+    e.preventDefault(); lb.querySelector('img').src = a.href; lb.querySelector('p').textContent = a.dataset.cap || ''; lb.classList.add('on');
+  }));
+  lb.addEventListener('click', () => lb.classList.remove('on'));
+  addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('on'); });
+</script>
+</body>
+</html>
