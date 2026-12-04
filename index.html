@@ -6,6 +6,19 @@
 <title>㈜탐라건축도장 | 제주 서귀포 건축도장·방수·시설물 유지보수</title>
 <meta name="description" content="제주 서귀포 ㈜탐라건축도장(TAMRA PAINTING). 건축도장, 옥상 방수·차열페인트, 시설물 유지보수 전문건설업체.">
 <link rel="icon" href="images/icon.png">
+<link rel="canonical" href="https://sk48593249-svg.github.io/tamra-painting/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="㈜탐라건축도장 | 제주 서귀포 건축도장·방수">
+<meta property="og:description" content="관공서 공사 수행 서귀포 전문건설업체. 건축도장, 옥상 방수·차열페인트, 시설물 유지보수. 064-805-7799">
+<meta property="og:image" content="https://sk48593249-svg.github.io/tamra-painting/images/nw_hero.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"㈜탐라건축도장","alternateName":"TAMRA PAINTING",
+ "url":"https://sk48593249-svg.github.io/tamra-painting/","logo":"https://sk48593249-svg.github.io/tamra-painting/images/logo.png",
+ "image":"https://sk48593249-svg.github.io/tamra-painting/images/nw_hero.jpg","telephone":"064-805-7799","faxNumber":"064-805-9344","email":"tamra0703@naver.com",
+ "address":{"@type":"PostalAddress","streetAddress":"김정문화로41번길 4, 2층","addressLocality":"서귀포시","addressRegion":"제주특별자치도","addressCountry":"KR"},
+ "areaServed":["서귀포시","제주특별자치도"],"founder":"김정아","foundingDate":"2026-09",
+ "knowsAbout":["건축도장","옥상 방수","차열페인트","습식 공사","시설물 유지보수","관공서 소액공사"]}
+</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>
   :root{
@@ -36,7 +49,10 @@
 
   /* hero */
   .hero{position:relative;min-height:min(100vh,860px);display:flex;align-items:center;color:#fff;overflow:hidden}
-  .hero .bg{position:absolute;inset:0;background:url(images/nw_hero.jpg) center/cover;transform:scale(1.06);animation:zoom 14s ease-out forwards}
+  .hero .bg{position:absolute;inset:0;background:url(images/nw_hero.jpg) center/cover;opacity:0;animation:heroFade 18s infinite}
+  .hero .bg.b2{background-image:url(images/wc_1.jpg);animation-delay:6s}
+  .hero .bg.b3{background-image:url(images/after1.jpg);animation-delay:12s}
+  @keyframes heroFade{0%{opacity:0;transform:scale(1.08)}6%{opacity:1}33%{opacity:1}40%{opacity:0;transform:scale(1)}100%{opacity:0}}
   .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(17,21,77,.94) 0%,rgba(27,32,112,.78) 45%,rgba(27,32,112,.25) 100%)}
   @keyframes zoom{to{transform:scale(1)}}
   .hero .wrap{position:relative;z-index:2;padding-top:90px;padding-bottom:60px}
@@ -171,6 +187,31 @@
   .cr dt{color:#9097a8;font-weight:600}
   .cr dd a{color:var(--navy);font-weight:600}
 
+  /* 흐르는 현장 사진 띠 */
+  .marquee{overflow:hidden;background:var(--navy-d);padding:22px 0}
+  .marquee .track{display:flex;gap:14px;width:max-content;animation:flow 50s linear infinite}
+  .marquee:hover .track{animation-play-state:paused}
+  .marquee figure{position:relative;width:280px;aspect-ratio:4/3;border-radius:12px;overflow:hidden;flex:none}
+  .marquee img{width:100%;height:100%;object-fit:cover}
+  .marquee figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;font-size:13px;font-weight:600;color:#fff;background:linear-gradient(transparent,rgba(8,10,35,.85))}
+  @keyframes flow{to{transform:translateX(-50%)}}
+
+  /* 견적 절차 */
+  .flow{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;counter-reset:f}
+  .flow div{position:relative;padding:30px 22px;border-radius:var(--r);background:var(--bg);counter-increment:f}
+  .flow div::before{content:counter(f);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;margin-bottom:16px}
+  .flow div:not(:last-child)::after{content:"→";position:absolute;right:-14px;top:38px;color:var(--gold);font-weight:800;font-size:20px;z-index:2}
+  .flow b{display:block;font-size:17px;color:var(--navy-d);margin-bottom:6px}
+  .flow span{font-size:14.5px;color:var(--gray)}
+
+  /* 자주 묻는 질문 */
+  .faq{max-width:860px;margin:0 auto}
+  .faq details{border-bottom:1px solid var(--line);padding:22px 4px}
+  .faq summary{cursor:pointer;list-style:none;font-size:18px;font-weight:700;color:var(--navy-d);display:flex;justify-content:space-between;gap:16px}
+  .faq summary::after{content:"+";color:var(--gold);font-size:24px;line-height:1;transition:.3s}
+  .faq details[open] summary::after{transform:rotate(45deg)}
+  .faq details p{margin-top:12px;color:var(--gray);font-size:16px}
+
   footer{background:#0b0e33;color:#8d93b5;font-size:13.5px;padding:40px 0}
   footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
   footer img{height:38px;opacity:.85}
@@ -190,12 +231,15 @@
     .proj{gap:30px}
     .proj.rev .ba{order:0}
     .gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:180px}
+    .flow{grid-template-columns:1fr 1fr}
+    .flow div::after{display:none}
   }
   @media (max-width:640px){
     nav a:not(.call){display:none}
     header .logo img{height:38px}
     section{padding:80px 0}
-    .svc,.why-grid{grid-template-columns:1fr}
+    .svc,.why-grid,.flow{grid-template-columns:1fr}
+    .marquee figure{width:200px}
     .steps{grid-template-columns:repeat(2,1fr)}
     .gal a.big{grid-column:span 2;grid-row:span 1}
     .cl,.cr{padding:40px 28px}
@@ -218,6 +262,7 @@
       <a href="#works">시공 실적</a>
       <a href="#career">대표 경력</a>
       <a href="#process">시공 과정</a>
+      <a href="#estimate">견적 절차</a>
       <a href="#contact">회사 정보</a>
       <a class="call" href="tel:064-805-7799">064-805-7799</a>
     </nav>
@@ -225,7 +270,7 @@
 </header>
 
 <section class="hero" id="top">
-  <div class="bg"></div>
+  <div class="bg"></div><div class="bg b2"></div><div class="bg b3"></div>
   <div class="wrap">
     <div class="eyebrow">TAMRA PAINTING · SEOGWIPO JEJU</div>
     <h1>정직한 시공,<br><em>완벽한 마감</em></h1>
@@ -243,6 +288,8 @@
   </div>
   <div class="scroll">SCROLL</div>
 </section>
+
+<div class="marquee" aria-label="현장 사진"><div class="track"><figure><img src="images/nw_after2.jpg" alt="남원 · 옥상 차열도장" loading="lazy"><figcaption>남원 · 옥상 차열도장</figcaption></figure><figure><img src="images/wc_1.jpg" alt="월드컵경기장 · 출입구 도장" loading="lazy"><figcaption>월드컵경기장 · 출입구 도장</figcaption></figure><figure><img src="images/after1.jpg" alt="영천동 · 운동기구 재도장" loading="lazy"><figcaption>영천동 · 운동기구 재도장</figcaption></figure><figure><img src="images/nw_s4.jpg" alt="남원 · 차열페인트 1차" loading="lazy"><figcaption>남원 · 차열페인트 1차</figcaption></figure><figure><img src="images/wc_2.jpg" alt="월드컵경기장 · 고소 도장" loading="lazy"><figcaption>월드컵경기장 · 고소 도장</figcaption></figure><figure><img src="images/case2.jpg" alt="영천동 · 손잡이 교체" loading="lazy"><figcaption>영천동 · 손잡이 교체</figcaption></figure><figure><img src="images/nw_g1.jpg" alt="남원 · 벽체 프라이머" loading="lazy"><figcaption>남원 · 벽체 프라이머</figcaption></figure><figure><img src="images/wc_after.jpg" alt="월드컵경기장 · 계단 도장" loading="lazy"><figcaption>월드컵경기장 · 계단 도장</figcaption></figure><figure><img src="images/work1.jpg" alt="영천동 · 도장 작업" loading="lazy"><figcaption>영천동 · 도장 작업</figcaption></figure><figure><img src="images/nw_after2.jpg" aria-hidden="true" alt="남원 · 옥상 차열도장" loading="lazy"><figcaption>남원 · 옥상 차열도장</figcaption></figure><figure><img src="images/wc_1.jpg" aria-hidden="true" alt="월드컵경기장 · 출입구 도장" loading="lazy"><figcaption>월드컵경기장 · 출입구 도장</figcaption></figure><figure><img src="images/after1.jpg" aria-hidden="true" alt="영천동 · 운동기구 재도장" loading="lazy"><figcaption>영천동 · 운동기구 재도장</figcaption></figure><figure><img src="images/nw_s4.jpg" aria-hidden="true" alt="남원 · 차열페인트 1차" loading="lazy"><figcaption>남원 · 차열페인트 1차</figcaption></figure><figure><img src="images/wc_2.jpg" aria-hidden="true" alt="월드컵경기장 · 고소 도장" loading="lazy"><figcaption>월드컵경기장 · 고소 도장</figcaption></figure><figure><img src="images/case2.jpg" aria-hidden="true" alt="영천동 · 손잡이 교체" loading="lazy"><figcaption>영천동 · 손잡이 교체</figcaption></figure><figure><img src="images/nw_g1.jpg" aria-hidden="true" alt="남원 · 벽체 프라이머" loading="lazy"><figcaption>남원 · 벽체 프라이머</figcaption></figure><figure><img src="images/wc_after.jpg" aria-hidden="true" alt="월드컵경기장 · 계단 도장" loading="lazy"><figcaption>월드컵경기장 · 계단 도장</figcaption></figure><figure><img src="images/work1.jpg" aria-hidden="true" alt="영천동 · 도장 작업" loading="lazy"><figcaption>영천동 · 도장 작업</figcaption></figure></div></div>
 
 <section id="service">
   <div class="wrap">
@@ -417,6 +464,38 @@
       <a class="wide" href="images/nw_hero.jpg" data-cap="남원청소년문화의집 옥상 완료"><img src="images/nw_hero.jpg" alt="" loading="lazy"><span>남원 · 옥상 전경</span></a>
       <a href="images/case2.jpg" data-cap="영천동 손잡이 교체"><img src="images/case2.jpg" alt="" loading="lazy"><span>영천동 · 손잡이 교체</span></a>
       <a href="images/after2.jpg" data-cap="영천동 운동기구 재도장"><img src="images/after2.jpg" alt="" loading="lazy"><span>영천동 · 재도장</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="estimate">
+  <div class="wrap">
+    <div class="head rv">
+      <div class="eyebrow">HOW TO START</div>
+      <h2>사진 한 장으로 시작하는<br>견적 절차</h2>
+      <p>처음 맡기시는 분도 순서대로 따라오시면 됩니다.</p>
+    </div>
+    <div class="flow rv">
+      <div><b>현장 사진 보내기</b><span>전화나 이메일로 사진과 위치를 알려 주세요.</span></div>
+      <div><b>현장 확인</b><span>서귀포 현지 업체라 가까운 현장은 빨리 가서 봅니다.</span></div>
+      <div><b>견적서·내역서</b><span>관공서 양식에 맞춘 설계내역서도 만들어 드립니다.</span></div>
+      <div><b>시공</b><span>정해진 공정 그대로, 단계마다 사진을 남깁니다.</span></div>
+      <div><b>준공·하자 관리</b><span>사진대지와 준공 서류를 드리고, 하자담보 기간 동안 책임집니다.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="head center rv">
+      <div class="eyebrow">FAQ</div>
+      <h2>자주 묻는 질문</h2>
+    </div>
+    <div class="faq rv">
+      <details><summary>관공서 소액공사도 맡길 수 있나요?</summary><p>네. 전문건설업(도장·습식·방수) 등록 업체로 서귀포시·동 주민센터 공사를 수행하고 있습니다. 견적서와 설계내역서, 착공·준공 서류까지 준비해 드립니다.</p></details>
+      <details><summary>개인 건물이나 상가 옥상도 시공하나요?</summary><p>네. 건물 외벽 도장, 옥상 방수, 차열페인트 모두 상담해 드립니다. 현장 사진을 먼저 보내 주시면 상담이 빠릅니다.</p></details>
+      <details><summary>옥상 차열페인트는 어떤 순서로 칠하나요?</summary><p>청소 → 바탕면 정리(들뜬 곳·균열 보수) → 프라이머 → 차열페인트 1차 → 2차 순서입니다. 위의 시공 과정 사진이 실제 현장 모습입니다.</p></details>
+      <details><summary>공사 후 문제가 생기면 어떻게 하나요?</summary><p>하자담보 기간 안에 문제가 생기면 다시 가서 고칩니다. 공사마다 시공 전·중·후 사진을 남겨 두기 때문에 원인 확인도 빠릅니다.</p></details>
     </div>
   </div>
 </section>
